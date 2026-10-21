@@ -1,4 +1,4 @@
-**[Home](Home)** · **[What's New](Whats-New)**
+**[Home](Home)** · **[What's New](What's-New)**
 
 ### Running a site
 
