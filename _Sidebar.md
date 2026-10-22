@@ -5,6 +5,7 @@
 - [Before You Start](Before-You-Start)
 - [New Site](New-Site)
 - [Existing Site](Existing-Site)
+- [Several Sites](Several-Sites)
 - [Users and Access](Users-and-Access)
 - [Authors](Authors)
 - [Updating](Updating)
