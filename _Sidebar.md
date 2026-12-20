@@ -14,6 +14,7 @@
 - [Configuration](Configuration)
 - [Configuration Files](Configuration-Files)
 - [Security](Security)
+- [Security Practices](Security-Practices)
 - [Troubleshooting](Troubleshooting)
 
 ### Developing and testing
@@ -21,3 +22,4 @@
 - [Development](Development)
 - [Test Environment](Test-Environment)
 - [Testing](Testing)
+- [Security Model](Security-Model)
